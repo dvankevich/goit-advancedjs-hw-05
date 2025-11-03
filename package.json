@@ -1,0 +1,17 @@
+{
+    "name": "ts_courses",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "start": "web-dev-server --node-resolve --open --watch"
+    },
+    "keywords": [],
+    "author": "Dmytro Vankevych <dvankevich@gmail.com>",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/body-parser": "^1.19.6",
+        "@web/dev-server": "^0.4.6"
+    }
+}
